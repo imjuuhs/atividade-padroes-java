@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Executar Main",
+            "request": "launch",
+            "mainClass": "br.com.atividade.Main",
+            "projectName": "atividade-padroes-java"
+        },
+        {
+            "type": "java",
+            "name": "Executar Factory Method",
+            "request": "launch",
+            "mainClass": "br.com.atividade.factorymethod.TesteFactoryMethod",
+            "projectName": "atividade-padroes-java"
+        },
+        {
+            "type": "java",
+            "name": "Executar Abstract Factory",
+            "request": "launch",
+            "mainClass": "br.com.atividade.abstractfactory.TesteAbstractFactory",
+            "projectName": "atividade-padroes-java"
+        }
+    ]
+}
